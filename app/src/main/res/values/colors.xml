@@ -3,4 +3,11 @@
     <color name="colorPrimary">#6200EE</color>
     <color name="colorPrimaryDark">#3700B3</color>
     <color name="colorAccent">#03DAC5</color>
+
+    <!-- 计算器配色 -->
+    <color name="calcBackground">#FFFFFF</color>
+    <color name="calcDisplayBackground">#2B2B33</color>
+    <color name="calcActionText">#FF7043</color>
+    <color name="calcButtonBackground">#F2F3F7</color>
+    <color name="calcOperatorText">@color/colorPrimary</color>
 </resources>
